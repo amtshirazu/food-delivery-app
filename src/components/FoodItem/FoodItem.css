@@ -1,0 +1,79 @@
+.food-items {
+    width: 100%;
+    margin: auto;
+    border-radius: 15px;
+    box-shadow: 0px 5px 12px rgb(37, 34, 33);
+    transition: 0.3s;
+    animation: fadeIn 1s;
+}
+
+.food-image {
+    border-radius: 15px 15px 0px 0px;
+    width: 100%;
+}
+
+.food-info{
+    width: 100%;
+    padding: 8px;
+}
+
+.name-rating {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.name-rating p{
+    font-weight: 500;
+    font-size: 17px;
+}
+
+.name-rating img{
+    width: 70px;
+}
+
+.description {
+    font-size: 15px;
+    margin-bottom: 5px;
+}
+
+.price {
+    color: rgb(252, 108, 82);
+    font-size: 20px;
+    font-weight: 500;
+    margin: 10px 0px;
+}
+
+.food-image-container {
+    position: relative;
+}
+
+.add-icon-white {
+    position: absolute;
+    bottom: 13px;
+    right: 8px;
+    width: 35px;
+    cursor: pointer;
+}
+
+.add-delete-icon {
+    position: absolute;
+    bottom: 8px;
+    right: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 5px;
+    background-color: rgb(247, 148, 112);
+    padding: 5px 10px;
+    border: 2px solid tomato;
+    border-radius: 50px;
+    cursor: pointer;
+}
+
+.add-delete-icon img {
+    width: 28px;
+}
+
+
